@@ -8,6 +8,24 @@ This file follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and 
 
 ---
 
+## [0.1.35]
+
+### Security
+
+- **Upstream dependency updates**: MynetworK v0.13.11 to v0.13.19 fix security advisories in bundled libraries, including `react-router-dom`, `ws`, `undici`, `hono`, `i18next`, `dompurify`, `tar-fs` and `fflate`.
+
+### Added
+
+- **Exporter settings**: a hint under the Prometheus endpoint URL tells where its domain can be changed (Administration > General > Public URL).
+- **API**: `/api/connection/summary` returns the Freebox public IPv4 and IPv6 addresses, and `/api/plugins/unifi/card-devices` returns the IP addresses of the gateway WAN links.
+
+### Changed
+
+- **App icon**: the favicon and the PWA icon now use the MynetworK "MK" logo.
+- **Upstream sync**: base image bumped from MynetworK v0.13.10 to v0.13.19 (`ghcr.io/erreur32/mynetwork:0.13.19`, amd64 + arm64). See the [MynetworK releases](https://github.com/Erreur32/MynetworK/releases).
+
+---
+
 ## [0.1.34]
 
 ### Fixed
